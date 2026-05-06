@@ -1,0 +1,22 @@
+2026-05-04 07:00:48,132 17660 WARNING ? odoo.tools.config: missing --http-interface/http_interface, using 0.0.0.0 by default, will change to 127.0.0.1 in 20.0 
+2026-05-04 07:00:48,133 17660 INFO ? odoo: Odoo version 19.0+e-20251211 
+2026-05-04 07:00:48,133 17660 INFO ? odoo: Using configuration file at c:\program files\odoo 19.0e\server\odoo.conf 
+2026-05-04 07:00:48,133 17660 INFO ? odoo: addons paths: _NamespacePath(['C:\\Program Files\\Odoo 19.0e\\server\\odoo\\addons', 'C:\\Users\\BUTT\\AppData\\Local\\OpenERP S.A.\\Odoo\\addons\\19.0', 'c:\\program files\\odoo 19.0e\\server\\odoo\\addons', 'c:\\program files\\odoo 19.0e\\server\\addons']) 
+2026-05-04 07:00:48,133 17660 INFO ? odoo: database: openpg@localhost:5432 
+2026-05-04 07:01:02,200 17660 INFO ? odoo.service.server: Initiating shutdown 
+2026-05-04 07:01:02,200 17660 INFO ? odoo.service.server: Hit CTRL-C again or send a second signal to force the shutdown. 
+2026-05-04 07:01:02,209 17660 INFO ? odoo.service.server: A child process was found, pid is psutil.Process(pid=7288, name='conhost.exe', status='running', started='07:00:29'), process may hang 
+2026-05-04 07:01:09,521 19260 INFO ? odoo: Odoo version 19.0+e-20251211 
+2026-05-04 07:01:09,521 19260 INFO ? odoo: Using configuration file at c:\program files\odoo 19.0e\server\odoo.conf 
+2026-05-04 07:01:09,521 19260 INFO ? odoo: addons paths: _NamespacePath(['C:\\Program Files\\Odoo 19.0e\\server\\odoo\\addons', 'c:\\users\\butt\\appdata\\local\\openerp s.a\\odoo\\addons\\19.0', 'c:\\program files\\odoo 19.0e\\server\\odoo\\addons', 'c:\\program files\\odoo 19.0e\\server\\addons']) 
+2026-05-04 07:01:09,521 19260 INFO ? odoo: database: openpg@localhost:5432 
+2026-05-04 07:01:10,935 19260 INFO ? odoo.service.server: HTTP service (werkzeug) running on DESKTOP-N1GV2IT.Home:8069 
+2026-05-04 07:01:14,984 19260 INFO ? odoo.sql_db: Connection to the database failed 
+2026-05-04 07:01:19,038 19260 INFO ? odoo.sql_db: Connection to the database failed 
+2026-05-04 07:02:57,926 19260 INFO ? odoo.sql_db: Connection to the database failed 
+2026-05-04 07:02:57,955 19260 INFO ? werkzeug: 127.0.0.1 - - [04/May/2026 07:02:57] "GET / HTTP/1.1" 303 - 0 0.000 4.069
+2026-05-04 07:03:02,013 19260 INFO ? odoo.sql_db: Connection to the database failed 
+2026-05-04 07:03:06,040 19260 INFO ? odoo.sql_db: Connection to the database failed 
+2026-05-04 07:03:06,041 19260 INFO ? werkzeug: 127.0.0.1 - - [04/May/2026 07:03:06] "GET /web/service-worker.js HTTP/1.1" 404 - 0 0.000 5.805
+2026-05-04 07:03:10,073 19260 INFO ? odoo.sql_db: Connection to the database failed 
+2026-05-04 07:03:10,074 19260 INFO ? werkzeug: 127.0.0.1 - - [04/May/2026 07:03:10] "GET /odoo HTTP/1.1" 303 - 0 0.000 12.096
